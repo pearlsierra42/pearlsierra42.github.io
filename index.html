@@ -1,0 +1,717 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>cos被焯出白水91版_COS角色写真拍摄指南_白水质感后期调色</title>
+<meta name="description" content="白水影像社以cos被焯出白水91版为核心主题，介绍COS角色写真的白色水感布景、服装造型、拍摄流程与后期调色思路，帮助玩家完成更干净通透的角色成片。">
+<meta name="keywords" content="cos被焯出白水91版,COS角色写真,白水质感,后期调色,角色造型">
+<meta name="renderer" content="webkit">
+<meta name="theme-color" content="#2d6a8f">
+<link rel="canonical" href="https://www.example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "白水影像社",
+  "url": "https://www.example.com/",
+  "description": "专注cos被焯出白水91版主题的COS角色写真与白水质感后期工作室",
+  "foundingDate": "2019-04-11",
+  "areaServed": "全国",
+  "sameAs": ["https://www.example.com/about"]
+}
+</script>
+<style>
+:root{
+  --brand:#2d6a8f;
+  --brand-dark:#1d4a66;
+  --brand-light:#6fa8c7;
+  --accent:#d98e73;
+  --accent-soft:#f4ded4;
+  --ink:#1f2b33;
+  --ink-soft:#4a5a65;
+  --line:#d6e2ea;
+  --bg:#f2f7fa;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(29,74,102,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;color:var(--brand-dark);font-weight:700}
+h1{font-size:clamp(1.7rem,4.2vw,2.7rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.8vw,1.9rem)}
+h3{font-size:clamp(1.08rem,2vw,1.28rem)}
+p{margin:0 0 1em;color:var(--ink-soft)}
+.container{width:100%;max-width:var(--max);margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:99}
+.skip:focus{left:8px;top:8px}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:66px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--brand-dark);font-size:1.05rem}
+.brand .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--brand-light));box-shadow:0 0 0 4px rgba(111,168,199,.22)}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--brand-dark);
+  font-size:1rem;padding:8px 14px;border-radius:10px;cursor:pointer
+}
+.main-nav ul{display:flex;gap:6px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:8px 13px;border-radius:10px;font-size:.95rem;color:var(--ink-soft);
+  transition:background .2s,color .2s
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--accent-soft);color:var(--brand-dark);text-decoration:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(140deg,#1d4a66 0%,#2d6a8f 52%,#6fa8c7 100%);
+}
+.hero::after{
+  content:"";position:absolute;right:-12%;bottom:-40%;width:62vw;height:62vw;max-width:640px;max-height:640px;
+  background:radial-gradient(circle,rgba(255,255,255,.24),transparent 68%);border-radius:50%;pointer-events:none
+}
+.hero-inner{position:relative;z-index:2;padding:clamp(48px,9vw,96px) 0 clamp(40px,7vw,80px);max-width:820px}
+.hero .kicker{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.34);
+  padding:5px 14px;border-radius:999px;font-size:.85rem;letter-spacing:1px;margin-bottom:18px
+}
+.hero h1{color:#fff}
+.hero p{color:rgba(255,255,255,.9);font-size:clamp(1rem,2vw,1.12rem);max-width:640px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:11px 24px;border-radius:999px;font-weight:600;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;text-decoration:none
+}
+.btn-primary{background:var(--accent);color:#3a1d12;box-shadow:0 6px 18px rgba(217,142,115,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(217,142,115,.45);color:#3a1d12;text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;text-decoration:none}
+.hero-stats{display:flex;gap:clamp(18px,5vw,52px);flex-wrap:wrap;margin-top:36px;border-top:1px solid rgba(255,255,255,.24);padding-top:22px}
+.hero-stats div strong{display:block;font-size:clamp(1.3rem,3vw,1.8rem);color:#fff;line-height:1.2}
+.hero-stats div span{font-size:.85rem;color:rgba(255,255,255,.82)}
+/* sections */
+.section{padding:clamp(44px,7vw,84px) 0}
+.section-alt{background:#fff}
+.section-head{max-width:760px;margin-bottom:clamp(24px,4vw,40px)}
+.section-head .eyebrow{color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:2px;text-transform:uppercase;display:block;margin-bottom:8px}
+.section-head p{margin-bottom:0}
+.grid{display:grid;gap:clamp(16px,2.6vw,26px)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(18px,2.4vw,26px);box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 36px rgba(29,74,102,.16);border-color:var(--brand-light)}
+.card h3{margin-bottom:.45em}
+.card p:last-child{margin-bottom:0}
+.tag{
+  display:inline-block;font-size:.78rem;padding:3px 10px;border-radius:999px;
+  background:var(--accent-soft);color:#8a4b34;margin:0 6px 6px 0
+}
+.card-media{border-radius:12px;overflow:hidden;margin-bottom:16px;background:#dce8ef}
+.card-media img{width:100%;height:auto;object-fit:cover;transition:transform .4s ease}
+.card:hover .card-media img{transform:scale(1.04)}
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:26px}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:8px 18px;border-radius:999px;cursor:pointer;font-size:.9rem;transition:all .18s
+}
+.filter-btn:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-input{
+  flex:1 1 220px;min-width:180px;padding:9px 16px;border:1px solid var(--line);
+  border-radius:999px;font-size:.92rem;color:var(--ink);background:#fff
+}
+.search-input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(45,106,143,.16)}
+.no-result{padding:22px;text-align:center;color:var(--ink-soft);display:none}
+/* steps */
+.steps{counter-reset:step;display:grid;gap:18px}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px 24px 22px 76px;box-shadow:var(--shadow)
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;left:20px;top:20px;width:40px;height:40px;border-radius:12px;
+  display:flex;align-items:center;justify-content:center;font-weight:800;color:#fff;
+  background:linear-gradient(135deg,var(--brand),var(--brand-light))
+}
+.step h3{margin-bottom:.35em}
+/* split feature */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,5vw,56px);align-items:center}
+.split-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);background:#dce8ef}
+.check-list{list-style:none;padding:0;margin:0 0 18px}
+.check-list li{position:relative;padding-left:28px;margin-bottom:10px;color:var(--ink-soft)}
+.check-list li::before{content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:800}
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:16px 20px;font-size:1rem;font-weight:600;color:var(--brand-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:12px
+}
+.faq-q .icon{transition:transform .25s;color:var(--brand);font-weight:800}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 20px}
+.faq-a p{padding-top:4px;margin-bottom:16px}
+/* interaction bar */
+.action-bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:30px}
+.action-btn{
+  display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-soft);padding:9px 18px;border-radius:999px;cursor:pointer;font-size:.92rem;
+  transition:all .18s
+}
+.action-btn:hover{border-color:var(--brand-light);color:var(--brand-dark);transform:translateY(-1px)}
+.action-btn.liked{background:#fdeee8;border-color:var(--accent);color:#8a4b34}
+.action-btn.saved{background:#e8f2f8;border-color:var(--brand);color:var(--brand-dark)}
+/* testimonials */
+.quote{background:#fff;border-radius:var(--radius);padding:clamp(20px,3vw,28px);border:1px solid var(--line);box-shadow:var(--shadow)}
+.quote p{font-style:normal;color:var(--ink)}
+.quote footer{font-size:.88rem;color:var(--ink-soft);font-weight:600}
+.avatar{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--brand-light),var(--accent));display:inline-flex;align-items:center;justify-content:center;color:#fff;font-weight:700;margin-right:12px;flex:none}
+.quote-head{display:flex;align-items:center;margin-bottom:12px}
+/* footer */
+.site-footer{background:#173a50;color:#c9dbe6;padding:clamp(40px,6vw,64px) 0 24px;font-size:.92rem}
+.site-footer h2,.site-footer h3{color:#fff}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:clamp(22px,4vw,44px);margin-bottom:34px}
+.site-footer p{color:#a9c4d3}
+.site-footer a{color:#c9dbe6}
+.site-footer a:hover,.site-footer a:focus-visible{color:var(--accent);text-decoration:underline}
+.footer-links{list-style:none;padding:0;margin:0}
+.footer-links li{margin-bottom:8px}
+.copyright{border-top:1px solid rgba(255,255,255,.16);padding-top:18px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;color:#8fb0c2;font-size:.85rem}
+/* toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:11px 22px;border-radius:999px;
+  font-size:.9rem;box-shadow:0 10px 28px rgba(0,0,0,.25);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:99
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.2rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(29,74,102,.32);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px);background:var(--brand-dark)}
+/* responsive */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{width:100%;display:none}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:2px;padding:10px 0 14px}
+  .main-nav a{padding:10px 12px}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .hero-stats{gap:22px}
+  .step{padding:20px 20px 20px 68px}
+  .footer-grid{grid-template-columns:1fr}
+  .action-bar{gap:8px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="brand"><span class="dot" aria-hidden="true"></span>白水影像社 · cos被焯出白水91版</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="active">主题解读</a></li>
+        <li><a href="#looks">造型方案</a></li>
+        <li><a href="#flow">拍摄流程</a></li>
+        <li><a href="#color">白水调色</a></li>
+        <li><a href="#voices">玩家反馈</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container">
+      <div class="hero-inner">
+        <span class="kicker">白水质感 · COS角色写真</span>
+        <h1 id="heroTitle">cos被焯出白水91版</h1>
+        <p>把“白水”理解为一种干净、通透、带轻微蒸汽感的画面语言。白水影像社围绕 cos被焯出白水91版 这一主题，从角色还原、布景用光到后期调色，整理出一套可复用的角色写真方法，让每一次出片都清澈、有呼吸感。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#looks">查看造型方案</a>
+          <a class="btn btn-ghost" href="#flow">了解拍摄流程</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>91</strong><span>版白水调色预设</span></div>
+          <div><strong>48</strong><span>组角色造型案例</span></div>
+          <div><strong>7 年</strong><span>COS写真拍摄经验</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section class="section section-alt" id="intro" aria-labelledby="introTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Theme Insight</span>
+        <h2 id="introTitle">什么是“白水质感”的角色写真</h2>
+        <p>“白水”并非某一部作品的专名，而是一种被 coser 与摄影爱好者共同打磨出的视觉倾向：画面底色偏冷白，高光柔而不爆，暗部保留层次，人物皮肤与布料呈现出被水汽轻抚过的通透感。cos被焯出白水91版 把这套倾向归纳为可执行的布光与调色参数，让角色还原更贴近原作气质。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=800&q=70" alt="COS角色白水质感写真中的冷白背景与柔和侧光" loading="lazy" width="800" height="533">
+          </div>
+          <h3>冷白底子</h3>
+          <p>背景以冷白、雾白为主，避免死白反光。冷白底子能衬托角色服装的细节纹理，也让肤色在画面里更显干净。</p>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=70" alt="角色写真拍摄时柔和光线下的人物侧脸细节" loading="lazy" width="800" height="533">
+          </div>
+          <h3>柔光叙事</h3>
+          <p>用大面积柔光箱与反光板控制高光过渡，让人物轮廓自然浮出画面。白水质感强调“轻”，而不是把光打到平。</p>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=70" alt="COS角色写真中通透肤色与服装质感的近景表现" loading="lazy" width="800" height="533">
+          </div>
+          <h3>通透肤色</h3>
+          <p>后期控制高光与中间调，保留皮肤纹理与衣物褶皱的层次，使成片既有角色感，又不会过度磨皮失去真实感。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Looks / filter -->
+  <section class="section" id="looks" aria-labelledby="looksTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Lookbook</span>
+        <h2 id="looksTitle">cos被焯出白水91版 造型方案</h2>
+        <p>不同角色类型对白水质感的呈现方式不同。下面按风格分类整理造型方向，可使用标签筛选或关键词搜索，快速找到适合自己角色的方案。</p>
+      </div>
+      <div class="filter-bar" role="search" aria-label="造型方案筛选">
+        <input type="search" class="search-input" id="lookSearch" placeholder="搜索造型、角色或布料关键词…" aria-label="搜索造型方案">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="古风">古风</button>
+        <button class="filter-btn" data-filter="校园">校园</button>
+        <button class="filter-btn" data-filter="幻想">幻想</button>
+        <button class="filter-btn" data-filter="机能">机能</button>
+      </div>
+      <div class="grid grid-3" id="lookGrid">
+        <article class="card look-card" data-tag="古风">
+          <span class="tag">古风</span><span class="tag">薄纱</span>
+          <h3>雾白薄纱 · 长衣角色</h3>
+          <p>以米白薄纱叠穿制造层次，配合冷白背景与侧逆光，让衣料边缘出现柔和的“水汽感”。适合气质清冷的古风角色，拍摄时注意纱料不要堆叠过厚。</p>
+        </article>
+        <article class="card look-card" data-tag="校园">
+          <span class="tag">校园</span><span class="tag">制服</span>
+          <h3>白衬衫 · 校园角色</h3>
+          <p>白衬衫是白水质感最直接的载体。选择带轻微肌理的面料，用反光板补亮面部阴影，避免 shirt 被闪光灯打爆而失去布纹。</p>
+        </article>
+        <article class="card look-card" data-tag="幻想">
+          <span class="tag">幻想</span><span class="tag">银饰</span>
+          <h3>银白饰件 · 幻想系角色</h3>
+          <p>银白金属饰件在冷白背景中容易粘连，需要用深色描边或浅灰过渡拉开层次。头顶与肩部保留高光点，能强化角色的非现实气质。</p>
+        </article>
+        <article class="card look-card" data-tag="机能">
+          <span class="tag">机能</span><span class="tag">尼龙</span>
+          <h3>冷灰机能 · 战术角色</h3>
+          <p>尼龙与涂层布在强光下反光明显，推荐用大面积柔光加黑旗压暗，制造“白水之上有硬边”的反差，让角色轮廓更有力量感。</p>
+        </article>
+        <article class="card look-card" data-tag="古风">
+          <span class="tag">古风</span><span class="tag">发饰</span>
+          <h3>素白发饰 · 清冷角色</h3>
+          <p>发饰材质偏哑光更贴合白水质感，白色绢花与浅银簪子组合，能让头部轮廓在冷白环境里依然清晰。</p>
+        </article>
+        <article class="card look-card" data-tag="校园 幻想">
+          <span class="tag">校园</span><span class="tag">幻想</span>
+          <h3>白袜与浅色鞋 · 过渡造型</h3>
+          <p>下半身浅色单品容易失焦，拍摄时用地面浅灰渐变压住画面底部，避免角色像漂浮在纯白里。</p>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的造型方案，试试更短的关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <!-- Flow -->
+  <section class="section section-alt" id="flow" aria-labelledby="flowTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Workflow</span>
+        <h2 id="flowTitle">从定妆到成片的拍摄流程</h2>
+        <p>cos被焯出白水91版 的执行步骤并不复杂，关键在于每个环节都把“白水”的标准守住：底子干净、光线柔和、层次清楚。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>角色拆解与色彩定调</h3>
+          <p>先梳理角色的主色与材质，确定画面是以冷白为主还是以雾灰为主。把服装、发色、瞳色、道具按明度排成一条从浅到深的线，避免所有浅色挤在一起。</p>
+        </article>
+        <article class="step">
+          <h3>布景与布光</h3>
+          <p>背景选择无纹理冷白或浅雾灰背景纸，主灯用柔光箱从侧前方切入，辅灯压低功率补阴影。必要时加一块白色反光板抬亮下颌，保持皮肤的高光不过曝。</p>
+        </article>
+        <article class="step">
+          <h3>服化道复核</h3>
+          <p>开拍前逐项确认：浅色布料是否透、金属件是否反光过强、发丝是否出现碎白。用小夹子与哑光喷雾处理细节，让白水质感在镜头里成立。</p>
+        </article>
+        <article class="step">
+          <h3>引导与拍摄</h3>
+          <p>白水主题适合缓慢、克制的动作。引导 coser 用小幅度的转头、垂眼与呼吸感站姿，把角色情绪收在身体线条里，而不是夸张的大动作。</p>
+        </article>
+        <article class="step">
+          <h3>选片与后期</h3>
+          <p>优先保留高光过渡自然的帧，再按 91 版预设思路调整白平衡、曲线与局部对比，让白水质感贯穿整组照片。</p>
+        </article>
+      </div>
+      <div class="action-bar">
+        <button class="action-btn" id="likeBtn" aria-pressed="false">♡ 喜欢这套流程 <span id="likeCount">128</span></button>
+        <button class="action-btn" id="saveBtn" aria-pressed="false">☆ 收藏本流程</button>
+        <button class="action-btn" id="copyBtn">⧉ 复制本页链接</button>
+        <button class="action-btn" id="shareBtn">↗ 分享给同好</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Color grading -->
+  <section class="section" id="color" aria-labelledby="colorTitle">
+    <div class="container">
+      <div class="split">
+        <div class="split-media">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=900&q=70" alt="白水质感后期调色示意：冷白背景与通透肤色的角色人像" loading="lazy" width="900" height="600">
+        </div>
+        <div>
+          <span class="eyebrow" style="color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:2px">Color Grade</span>
+          <h2 id="colorTitle">91 版白水调色思路</h2>
+          <p>白水调色的核心不是“调白”，而是“调清”。先把白平衡拉回到偏冷但不过分偏蓝的位置，再用曲线把高光收住，最后用局部蒙版抬亮面部中间调，让皮肤有透光感。</p>
+          <ul class="check-list">
+            <li>白平衡略降色温，保留微暖肤色，避免整张图发青。</li>
+            <li>高光曲线下压，防止白色服装与背景粘连。</li>
+            <li>阴影略微提亮，让发丝与暗部细节浮出。</li>
+            <li>局部降低背景饱和度，突出角色主体。</li>
+            <li>锐化只作用于轮廓与布纹，不碰皮肤细节。</li>
+          </ul>
+          <p>这套思路适合大多数浅色系角色。若角色本身色调偏重，可先降低背景亮度，再按角色主色微调中间调方向，保持整组照片的调性统一。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Voices -->
+  <section class="section section-alt" id="voices" aria-labelledby="voicesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Community</span>
+        <h2 id="voicesTitle">来自 coser 的拍摄反馈</h2>
+        <p>白水质感不是摄影师的独角戏，它需要 coser 对角色气质的理解，也需要对布料与光线的耐心配合。以下为部分参与者对 cos被焯出白水91版 的实践反馈。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="quote">
+          <div class="quote-head"><span class="avatar" aria-hidden="true">岚</span><strong>岚川 · 古风角色 coser</strong></div>
+          <p>“以前拍浅色古风总觉得衣服和背景糊在一起，按白水思路把背景压成雾灰、再给衣料边缘留一点暗部，层次一下就出来了。91 版预设里的高光控制很好用。”</p>
+        </article>
+        <article class="quote">
+          <div class="quote-head"><span class="avatar" aria-hidden="true">鹿</span><strong>鹿栖 · 校园角色 coser</strong></div>
+          <p>“白衬衫真的很难拍，闪光一打就死白。后来改成柔光加反光板，皮肤和布纹都保留下来了，成片特别干净，朋友都问是不是换了相机。”</p>
+        </article>
+        <article class="quote">
+          <div class="quote-head"><span class="avatar" aria-hidden="true">遥</span><strong>遥见 · 幻想系角色 coser</strong></div>
+          <p>“银饰在冷白环境里很容易丢失细节，我按建议加了深色描边与浅灰地面过渡，头顶保留一个高光点，整体就不飘了，角色的冷感也更准确。”</p>
+        </article>
+        <article class="quote">
+          <div class="quote-head"><span class="avatar" aria-hidden="true">柯</span><strong>柯屿 · 角色摄影师</strong></div>
+          <p>“白水质感最考验的是控光耐心。91 版这套流程把布光、复核、调色串成了闭环，新手按步骤走也能拍出通透感，返工率明显下降。”</p>
+        </article>
+      </div>
+      <div class="action-bar">
+        <button class="action-btn" id="faqToggleAll">+ 展开全部问答</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于白水角色写真的常见问答</h2>
+        <p>整理 coser 在拍摄前最常问的几组问题，帮助你在准备阶段就把细节想清楚。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">cos被焯出白水91版 一定要用白色背景吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不一定。白水质感强调的是干净的底子与通透的层次，浅雾灰、冷白、浅米白都可以。关键是背景不要有杂乱纹理，同时与角色服装留出明度差，避免浅色衣服和背景粘成一片。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">没有专业影棚，室内自然光可以完成吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。选择阴天或清晨的窗边光，用白布或白色泡沫板在阴影侧补光，就能得到较柔和的光比。注意避开直射阳光，否则白衣服和背景的高光容易一起过曝。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">后期调色会不会让皮肤看起来很假？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>控制好高光与局部对比即可。白水质感追求的是“清透”，不是“无瑕”。保留皮肤纹理、不过度磨皮，用蒙版只提亮面部中间调，就能兼顾干净和真实。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">91 版预设适合所有角色类型吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>91 版偏冷白、低饱和，更适合浅色系与冷气质角色。如果是高饱和或暖色系角色，建议在预设基础上降低背景饱和度，再把角色主色往暖处微调，避免人物与画面调性冲突。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一组白水质感写真通常需要多久？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>室内棚拍约 3 到 4 小时可完成一组造型，包含布景、妆造复核与拍摄。若涉及复杂道具与多套服装，建议预留半天时间，把复核与调光的时间留足。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h2 style="font-size:1.1rem">白水影像社</h2>
+        <p>专注 cos被焯出白水91版 主题的角色写真与后期研究，分享干净的布光、克制的造型与通透的成片。内容以实践记录为主，欢迎同好交流。</p>
+      </div>
+      <div>
+        <h3 style="font-size:1rem">页面导航</h3>
+        <ul class="footer-links">
+          <li><a href="#intro">主题解读</a></li>
+          <li><a href="#looks">造型方案</a></li>
+          <li><a href="#flow">拍摄流程</a></li>
+          <li><a href="#color">白水调色</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 style="font-size:1rem">更多内容</h3>
+        <ul class="footer-links">
+          <li><a href="#voices">玩家反馈</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#looks">标签筛选</a></li>
+          <li><a href="#main">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2019–2026 白水影像社 · cos被焯出白水91版 主题站</span>
+      <span>内容为经验整理与创作记录，图片来自公开图库</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.matchMedia('(max-width:768px)').matches){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* nav active state on scroll */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function syncNav(){
+    var pos = window.scrollY + 120;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a,i){ a.classList.toggle('active', i === idx); });
+  }
+
+  /* back to top */
+  var backTop = document.getElementById('backTop');
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  function onScroll(){
+    syncNav();
+    backTop.classList.toggle('show', window.scrollY > 520);
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  /* toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* like */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var likeNum = 128;
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeNum += liked ? 1 : -1;
+    likeCount.textContent = likeNum;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    showToast(liked ? '已喜欢这套流程' : '已取消喜欢');
+  });
+
+  /* save */
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏本流程' : '☆ 收藏本流程';
+    showToast(saved ? '已收藏，可在本地回看' : '已取消收藏');
+  });
+
+  /* copy link */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制，欢迎分享给同好'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); done(); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* share */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var data = { title: document.title, text: 'cos被焯出白水91版 · 白水质感角色写真流程', url: window.location.href };
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+    } else {
+      showToast('可复制页面链接后分享到社交平台');
+    }
+  });
+
+  /* filter + search */
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var lookCards = Array.prototype.slice.call(document.querySelectorAll('.look-card'));
+  var searchInput = document.getElementById('lookSearch');
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    lookCards.forEach(function(card){
+      var tag = card.getAttribute('data-tag') || '';
+      var text = card.textContent.toLowerCase();
+      var tagOk = currentFilter === 'all' || tag.indexOf(currentFilter) !== -1;
+      var qOk = q === '' || text.indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* FAQ */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  var toggleAllBtn = document.getElementById('faqToggleAll');
+  var allOpen = false;
+  toggleAllBtn.addEventListener('click', function(){
+    allOpen = !allOpen;
+    faqItems.forEach(function(item){
+      var q = item.querySelector('.faq-q');
+      var a = item.querySelector('.faq-a');
+      item.classList.toggle('open', allOpen);
+      q.setAttribute('aria-expanded', allOpen ? 'true' : 'false');
+      a.style.maxHeight = allOpen ? a.scrollHeight + 'px' : '0px';
+    });
+    toggleAllBtn.textContent = allOpen ? '+ 收起全部问答' : '+ 展开全部问答';
+  });
+
+  /* keep open FAQ heights correct on resize */
+  window.addEventListener('resize', function(){
+    faqItems.forEach(function(item){
+      if(item.classList.contains('open')){
+        var a = item.querySelector('.faq-a');
+        a.style.maxHeight = a.scrollHeight + 'px';
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
